@@ -11,7 +11,10 @@ builder.Services.AddSwaggerGen();
 
 builder.Services.AddControllers();
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+{
+    options.UseInMemoryDatabase("TalentDbInMemory");
+});
+
 builder.Services.AddScoped<DbInitializer>();
 
 builder.Services.AddScoped<ITalentRepository, TalentRepository>();

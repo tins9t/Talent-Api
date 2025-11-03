@@ -15,7 +15,7 @@ public class DbInitializer
             Id = Guid.NewGuid(),
             Name = "Tina",
             Title = "Software Developer Student",
-            ProfileText = "I enjoy learning new technologies, exploring different ways to solve problems, and building projects that challenge me.",
+            ProfileText = "I enjoy learning new technologies, exploring different ways to solve problems and building projects that challenge me.",
             Email = "tina@example.com",
             Phone = "+4512345678",
             City = "Roskilde",

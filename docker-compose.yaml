@@ -1,0 +1,21 @@
+﻿services:
+  talent-api:
+    image: talent.api
+    build:
+      context: .
+      dockerfile: Api/Dockerfile
+    depends_on:
+      - talent-db
+    ports:
+      - "5000:8080"
+
+  talent-db:
+    image: mcr.microsoft.com/azure-sql-edge:latest
+    environment:
+      MSSQL_SA_PASSWORD: "SuperSecret7!"
+      ACCEPT_EULA: "Y"
+    volumes:
+      - talent-data:/var/opt/mssql
+
+volumes:
+  talent-data:

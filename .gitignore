@@ -1,0 +1,33 @@
+﻿# Rider project files
+.idea/
+
+# Build outputs
+bin/
+obj/
+out/
+
+# User-specific settings
+*.user
+*.suo
+
+# Logs
+*.log
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# ASP.NET Core specific
+appsettings.*.json.user
+launchSettings.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary / env files
+*.tmp
+*.temp
+.env
